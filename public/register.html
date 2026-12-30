@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Registration</title>
+</head>
+<body>
+    <section>
+        <h2>Register Here</h2>
+
+        <form id="registerForm">
+            <input type="text" id="fullName" placeholder="Enter Your Full Name" required>
+
+            <input type="email" id="email" placeholder="Enter Your Email" required>
+
+            <input type="password" id="password" placeholder="Create Your Password" minlength="8" required>
+
+            <select id="role" required>
+                <option value="">Select Account Type</option>
+                <option value="patient">Patient</option>
+                <option value="doctor">Doctor</option>
+            </select>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p id="result"></p>
+    </section>
+
+    <script src="/js/register.js"></script>
+</body>
+</html>
